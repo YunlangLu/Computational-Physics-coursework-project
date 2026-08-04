@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.venv/
+breit_wigner_fit_result.png
+mcmc_corner_plot.png
+question.md
